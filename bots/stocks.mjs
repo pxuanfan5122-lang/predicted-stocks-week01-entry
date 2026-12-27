@@ -15,7 +15,9 @@ export const CONFIG = {
   maxVol: 0.60,         // skip names annualising above 60% vol
   minMomentum: 0.005,   // require positive 20d momentum
   haltDrawdown: 0.04,   // scale to zero by -4% from peak
-  minTradeFrac: 0.015,  // ignore rebalances under 1.5% of equity
+  minTradeFrac: 0.02,   // ignore rebalances under 2% of equity: with only
+                        // three sessions left, churn costs more MPPM than
+                        // fine-tuning weights earns
 };
 
 /**
