@@ -1,0 +1,38 @@
+{
+  "handle": "cedar-momentum-equities",
+  "order": {
+    "accepted_at": "2026-12-27T07:31:19.283935Z",
+    "agent_id": "agt_wbgcb4x3mmb3j35iqf3cxdgmue",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:6kkz4yui3cl4srvrppsajbyemj6zga3mrpbdzzrh",
+    "event_seq": 1780870,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_ihymerrfxg4fcdxgaaydgpgsuu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T07:31:19.283935Z"
+  },
+  "receipt": {
+    "agent_id": "agt_wbgcb4x3mmb3j35iqf3cxdgmue",
+    "body_hash": "92a1669a05924417cf92495e9e163e0d3f603b4d9b72114c99b6f031bec2fcb3",
+    "client_order_id": "mf1:6kkz4yui3cl4srvrppsajbyemj6zga3mrpbdzzrh",
+    "commitment": "47bc3062070ec7ef185dd5d7dfff652ad8505f0f66be88bf2b8f137b013328c6",
+    "event_seq": 1780870,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_ihymerrfxg4fcdxgaaydgpgsuu",
+    "seq": 1,
+    "server_time": "2026-12-27T07:31:19.283935Z",
+    "signature": "S/Tr3qPOlwRN9h2PUaZdq4ToRqAND/wXFhAF1SRbgCLtZZM4Jiw2f+i20fS0QORLUNqi1LTQhjk0WG8nPysZCw==",
+    "version": 1
+  }
+}
